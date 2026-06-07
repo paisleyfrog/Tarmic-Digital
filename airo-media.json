@@ -1,0 +1,291 @@
+{
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2219251715",
+    "searchQuery": "dark modern web agency workspace laptop code dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2227393664",
+      "https://img1.wsimg.com/isteam/getty/1299990773",
+      "https://img1.wsimg.com/isteam/getty/2258484344",
+      "https://img1.wsimg.com/isteam/getty/2257215026"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:07:23.564Z",
+    "lastUpdated": "2026-04-22T07:07:23.564Z",
+    "gettyId": "2219251715",
+    "alternativeGettyIds": [
+      "2227393664",
+      "1299990773",
+      "2258484344",
+      "2257215026"
+    ],
+    "requestedSize": {
+      "width": 1400,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,bold",
+    "minimumSize": "large"
+  },
+  "pages/home/portfolio-1": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2239914694",
+    "searchQuery": "modern website design mockup dark UI screen",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2208156879",
+      "https://img1.wsimg.com/isteam/getty/1731629004",
+      "https://img1.wsimg.com/isteam/getty/2178478042"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:07:24.910Z",
+    "lastUpdated": "2026-04-22T07:07:24.910Z",
+    "gettyId": "2239914694",
+    "alternativeGettyIds": [
+      "2208156879",
+      "1731629004",
+      "2178478042"
+    ],
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic"
+  },
+  "pages/home/portfolio-2": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1456192902",
+    "searchQuery": "ecommerce website design laptop screen product page",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1336651648",
+      "https://img1.wsimg.com/isteam/getty/2078574728",
+      "https://img1.wsimg.com/isteam/getty/2040237474"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:07:26.568Z",
+    "lastUpdated": "2026-04-22T07:07:26.568Z",
+    "gettyId": "1456192902",
+    "alternativeGettyIds": [
+      "1336651648",
+      "2078574728",
+      "2040237474"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold"
+  },
+  "pages/home/portfolio-3": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2213882595",
+    "searchQuery": "mobile app design UI mockup smartphone dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263760705",
+      "https://img1.wsimg.com/isteam/getty/2261386795",
+      "https://img1.wsimg.com/isteam/getty/2218462597"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:07:28.423Z",
+    "lastUpdated": "2026-04-22T07:07:28.423Z",
+    "gettyId": "2213882595",
+    "alternativeGettyIds": [
+      "2263760705",
+      "2261386795",
+      "2218462597"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic"
+  },
+  "pages/home/portfolio-4": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1155743591",
+    "searchQuery": "branding identity design logo typography dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1499019989",
+      "https://img1.wsimg.com/isteam/getty/1745385748",
+      "https://img1.wsimg.com/isteam/getty/1332708128"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:07:30.283Z",
+    "lastUpdated": "2026-04-22T07:07:30.283Z",
+    "gettyId": "1155743591",
+    "alternativeGettyIds": [
+      "1499019989",
+      "1745385748",
+      "1332708128"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,bold"
+  },
+  "pages/work/project-restaurant": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2184518485",
+    "searchQuery": "restaurant website design modern UI food industry digital",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1289177186",
+      "https://img1.wsimg.com/isteam/getty/2254713169",
+      "https://img1.wsimg.com/isteam/getty/1041154342"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:11:00.089Z",
+    "lastUpdated": "2026-04-22T07:11:00.089Z",
+    "gettyId": "2184518485",
+    "alternativeGettyIds": [
+      "1289177186",
+      "2254713169",
+      "1041154342"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,bold"
+  },
+  "pages/work/project-saas": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2220578551",
+    "searchQuery": "SaaS dashboard analytics platform dark UI data visualization",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2239914696",
+      "https://img1.wsimg.com/isteam/getty/2195174744",
+      "https://img1.wsimg.com/isteam/getty/2254504523"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:11:01.897Z",
+    "lastUpdated": "2026-04-22T07:11:01.897Z",
+    "gettyId": "2220578551",
+    "alternativeGettyIds": [
+      "2239914696",
+      "2195174744",
+      "2254504523"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,bold"
+  },
+  "pages/work/project-ecommerce": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260218191",
+    "searchQuery": "ecommerce online store product page modern clean design",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2193206863",
+      "https://img1.wsimg.com/isteam/getty/912585596",
+      "https://img1.wsimg.com/isteam/getty/2184623800"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:11:04.006Z",
+    "lastUpdated": "2026-04-22T07:11:04.006Z",
+    "gettyId": "2260218191",
+    "alternativeGettyIds": [
+      "2193206863",
+      "912585596",
+      "2184623800"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "vivid,bold"
+  },
+  "pages/work/project-realestate": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2157001293",
+    "searchQuery": "real estate property website luxury modern architecture digital",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1999676250",
+      "https://img1.wsimg.com/isteam/getty/1329999873",
+      "https://img1.wsimg.com/isteam/getty/165303088"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:11:05.779Z",
+    "lastUpdated": "2026-04-22T07:11:05.779Z",
+    "gettyId": "2157001293",
+    "alternativeGettyIds": [
+      "1999676250",
+      "1329999873",
+      "165303088"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,natural"
+  },
+  "pages/work/project-fitness": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1444122761",
+    "searchQuery": "fitness gym brand website bold dark design athletic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1164951211",
+      "https://img1.wsimg.com/isteam/getty/519998655",
+      "https://img1.wsimg.com/isteam/getty/896052782"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:11:07.554Z",
+    "lastUpdated": "2026-04-22T07:11:07.554Z",
+    "gettyId": "1444122761",
+    "alternativeGettyIds": [
+      "1164951211",
+      "519998655",
+      "896052782"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic"
+  },
+  "pages/work/project-law": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2182419161",
+    "searchQuery": "law firm professional website corporate clean minimal design",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1302772448",
+      "https://img1.wsimg.com/isteam/getty/2158820046",
+      "https://img1.wsimg.com/isteam/getty/2062269810"
+    ],
+    "userModified": false,
+    "createdAt": "2026-04-22T07:11:09.102Z",
+    "lastUpdated": "2026-04-22T07:11:09.102Z",
+    "gettyId": "2182419161",
+    "alternativeGettyIds": [
+      "1302772448",
+      "2158820046",
+      "2062269810"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "cool,dramatic"
+  }
+}
